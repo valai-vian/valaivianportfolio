@@ -1,0 +1,6 @@
+{
+  "name": "Valaivian",
+  "description": "Eleven shipped, deployed web products by team Valaivian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
